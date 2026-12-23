@@ -1,5 +1,7 @@
 ## Hi there 👋
 
+Electronics/Firmware Engineer FAE at Altera. Previously developer at Oxford Nanopore Tech and Motorola.
+
 <!--
 **gavin5342/gavin5342** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
